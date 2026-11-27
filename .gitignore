@@ -1,0 +1,7 @@
+ch*_raw.txt
+*.o
+*.ko
+*.mod.c
+*.order
+*.symvers
+.DS_Store
